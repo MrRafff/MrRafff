@@ -13,17 +13,6 @@
 
 ---
 
-## 🛠 Tech Stack
-
-- 🐧 Linux (Kali Linux)
-- 🖥 GNOME / System Customization
-- 🌐 Networking & Enumeration
-- 🔍 Recon & Exploitation Techniques
-- 🐚 Bash Scripting
-- 🟢 Node.js (Bot Development)
-
----
-
 ## 📂 Featured Projects
 
 - 🔐 HTB Machine Analysis & Methodology Writeups  
@@ -32,13 +21,6 @@
 
 ---
 
-## 📈 Currently Learning
-
-- Advanced Privilege Escalation  
-- Web Application Security  
-- Automation & Tool Development  
-
----
 
 ## 🎯 Goal
 
